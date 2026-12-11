@@ -1,0 +1,10 @@
+{
+  "name": "NASR CAREER 3D Training",
+  "short_name": "NASR 3D",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "lang": "ar",
+  "dir": "rtl"
+}

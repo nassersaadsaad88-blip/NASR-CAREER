@@ -1,0 +1,279 @@
+{
+  "game": {
+    "title": "NASR CAREER",
+    "data_version": "1.0.0",
+    "currency": "EUR",
+    "note": "بيانات تجريبية خيالية قابلة للتعديل قبل النشر.",
+    "build": "1.1.0",
+    "platform": "Web/PWA prototype",
+    "language": "ar"
+  },
+  "player": {
+    "id": "player_001",
+    "name": "Nasser10",
+    "nationality": "ليبيا",
+    "age": 25,
+    "position": "LW",
+    "preferred_foot": "left",
+    "overall": 87,
+    "level": 25,
+    "experience": 1250,
+    "experience_to_next_level": 3000,
+    "attributes": {
+      "pace": 92,
+      "shooting": 86,
+      "passing": 84,
+      "dribbling": 91,
+      "defending": 48,
+      "physical": 78
+    },
+    "season_stats": {
+      "matches": 42,
+      "goals": 28,
+      "assists": 16,
+      "average_rating": 8.2
+    },
+    "energy": 100,
+    "morale": 85,
+    "market_value": 65000000,
+    "shirt_number": 10
+  },
+  "clubs": [
+    {
+      "id": "club_nasr",
+      "name": "NASR FC",
+      "country": "ليبيا",
+      "league": "الدوري الممتاز",
+      "prestige": 62,
+      "budget": 12000000
+    },
+    {
+      "id": "club_milano",
+      "name": "Milano City",
+      "country": "إيطاليا",
+      "league": "الدوري الإيطالي",
+      "prestige": 78,
+      "budget": 85000000
+    },
+    {
+      "id": "club_paris",
+      "name": "Paris Royals",
+      "country": "فرنسا",
+      "league": "الدوري الفرنسي",
+      "prestige": 90,
+      "budget": 180000000
+    },
+    {
+      "id": "club_madrid",
+      "name": "Madrid Kings",
+      "country": "إسبانيا",
+      "league": "الدوري الإسباني",
+      "prestige": 94,
+      "budget": 220000000
+    },
+    {
+      "id": "club_london",
+      "name": "London Athletic",
+      "country": "إنجلترا",
+      "league": "الدوري الإنجليزي",
+      "prestige": 88,
+      "budget": 150000000
+    }
+  ],
+  "contract": {
+    "club_id": "club_madrid",
+    "start_date": "2026-07-01",
+    "end_date": "2029-06-30",
+    "weekly_salary": 220000,
+    "release_clause": 95000000
+  },
+  "transfer_offers": [
+    {
+      "id": "offer_001",
+      "club_id": "club_paris",
+      "status": "pending",
+      "transfer_fee": 85000000,
+      "weekly_salary": 350000,
+      "contract_years": 5,
+      "squad_role": "لاعب أساسي",
+      "deadline_days": 5,
+      "required_overall": 85
+    },
+    {
+      "id": "offer_002",
+      "club_id": "club_london",
+      "status": "pending",
+      "transfer_fee": 72000000,
+      "weekly_salary": 310000,
+      "contract_years": 4,
+      "squad_role": "لاعب مهم",
+      "deadline_days": 7,
+      "required_overall": 83
+    }
+  ],
+  "career_history": [
+    {
+      "club_id": "club_nasr",
+      "from": "2021-07-01",
+      "to": "2023-06-30",
+      "appearances": 38,
+      "goals": 14,
+      "assists": 9
+    },
+    {
+      "club_id": "club_milano",
+      "from": "2023-07-01",
+      "to": "2026-06-30",
+      "appearances": 96,
+      "goals": 41,
+      "assists": 27
+    },
+    {
+      "club_id": "club_madrid",
+      "from": "2026-07-01",
+      "to": null,
+      "appearances": 42,
+      "goals": 28,
+      "assists": 16
+    }
+  ],
+  "transfer_rules": {
+    "accept_offer": [
+      "يجب أن تكون حالة العرض pending.",
+      "يجب أن يكون تقييم اللاعب مساوياً أو أعلى من required_overall.",
+      "عند القبول، يُغلق العقد السابق بتاريخ الانتقال.",
+      "يُحدّث النادي الحالي والعقد والراتب.",
+      "يُضاف النادي السابق إلى سجل المسيرة.",
+      "تتحول حالة العرض إلى accepted وتُرفض بقية العروض المعلقة."
+    ],
+    "reject_offer": [
+      "تتحول حالة العرض إلى rejected.",
+      "يبقى النادي والعقد الحاليان دون تغيير."
+    ],
+    "offer_expiry": "ينقص deadline_days بمقدار يوم عند تقدم يوم داخل اللعبة، وينتهي العرض عند وصوله إلى صفر."
+  },
+  "wallet": {
+    "coins": 2350000,
+    "gems": 8750
+  },
+  "season": {
+    "name": "2026/2027",
+    "week": 1,
+    "played_fixtures": 0
+  },
+  "fixtures": [
+    {
+      "id": "fx1",
+      "week": 1,
+      "opponent": "Coastal United",
+      "competition": "الدوري الممتاز",
+      "home": true,
+      "played": false
+    },
+    {
+      "id": "fx2",
+      "week": 2,
+      "opponent": "Capital SC",
+      "competition": "الدوري الممتاز",
+      "home": false,
+      "played": false
+    },
+    {
+      "id": "fx3",
+      "week": 3,
+      "opponent": "Desert Stars",
+      "competition": "كأس النصر",
+      "home": true,
+      "played": false
+    },
+    {
+      "id": "fx4",
+      "week": 4,
+      "opponent": "Blue Harbor",
+      "competition": "الدوري الممتاز",
+      "home": false,
+      "played": false
+    },
+    {
+      "id": "fx5",
+      "week": 5,
+      "opponent": "Mountain FC",
+      "competition": "الدوري الممتاز",
+      "home": true,
+      "played": false
+    }
+  ],
+  "club_squad": [
+    {
+      "id": "teammate_1",
+      "name": "Omar Saleh",
+      "position": "GK",
+      "overall": 79
+    },
+    {
+      "id": "teammate_2",
+      "name": "Adam Mansour",
+      "position": "CB",
+      "overall": 82
+    },
+    {
+      "id": "teammate_3",
+      "name": "Yousef Ali",
+      "position": "CM",
+      "overall": 84
+    },
+    {
+      "id": "teammate_4",
+      "name": "Karim Nouri",
+      "position": "ST",
+      "overall": 86
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first_goal",
+      "name": "الهدف الأول",
+      "description": "سجل هدفك الأول في المسيرة",
+      "unlocked": true
+    },
+    {
+      "id": "play_10",
+      "name": "عشر مباريات",
+      "description": "شارك في 10 مباريات",
+      "unlocked": true
+    },
+    {
+      "id": "top_scorer",
+      "name": "الهداف",
+      "description": "سجل 30 هدفاً في الموسم",
+      "unlocked": false
+    },
+    {
+      "id": "training_hero",
+      "name": "بطل التدريب",
+      "description": "ارفع أي مهارة إلى 95",
+      "unlocked": false
+    }
+  ],
+  "settings": {
+    "sound": true,
+    "vibration": false,
+    "quality": "medium"
+  },
+  "project_version": "1.3",
+  "career_features": [
+    "local_save",
+    "training",
+    "skill_progression",
+    "club_transfer_prototype",
+    "match_stats"
+  ],
+  "match_features": [
+    "touch_controls",
+    "basic_opponent_ai",
+    "goalkeeper_tracking",
+    "score_clock",
+    "shooting",
+    "passing"
+  ]
+}

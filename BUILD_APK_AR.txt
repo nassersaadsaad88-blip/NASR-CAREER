@@ -1,0 +1,30 @@
+طريقة بناء APK لمشروع NASR CAREER
+=================================
+
+لم أتمكن من إخراج APK من بيئة المحادثة لأن Android SDK وGradle غير مثبتين فيها. لذلك أرفقت طريقة بناء فعلية، بما فيها سير عمل GitHub Actions الذي يبني APK على خادم Android مستضاف.
+
+الخيار 1 — Windows:
+1. ثبّت Node.js LTS وAndroid Studio.
+2. افتح مجلد NASR_CAREER_3D_Prototype.
+3. تأكد من تثبيت Android SDK وJDK 17 من Android Studio.
+4. شغّل BUILD_ANDROID_WINDOWS.bat.
+5. ينتج APK في android/app/build/outputs/apk/debug/app-debug.apk.
+
+الخيار 2 — Linux/macOS:
+1. ثبّت Node.js LTS وAndroid Studio/Android SDK وJDK 17.
+2. افتح الطرفية داخل مجلد المشروع.
+3. نفّذ: chmod +x BUILD_ANDROID_LINUX_MAC.sh
+4. نفّذ: ./BUILD_ANDROID_LINUX_MAC.sh
+
+الخيار 3 — بناء مستضاف عبر GitHub:
+1. أنشئ مستودعاً جديداً في حساب GitHub.
+2. ارفع محتويات هذا المجلد إلى المستودع.
+3. افتح تبويب Actions.
+4. شغّل Build NASR CAREER APK عبر Run workflow، أو ادفع commit إلى main.
+5. بعد نجاح العملية افتح نتيجة التشغيل ثم Artifacts ونزّل NASR-CAREER-debug-APK.
+هذا يتطلب حساب GitHub واتصال إنترنت، ولا يتطلب تثبيت Android SDK على هاتفك.
+
+مهم:
+- APK الناتج Debug للاختبار فقط.
+- للنشر العام يلزم إعداد توقيع Release ومفتاح خاص.
+- لا تشارك keystore أو كلمات مروره.
